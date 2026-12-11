@@ -1,0 +1,11 @@
+{
+  "name": "checkers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checkers for two players or against the phone, with a session scoreboard.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "icons": "python3 tools/make_icons.py"
+  },
+  "license": "MIT"
+}
